@@ -9,7 +9,7 @@ function App() {
     salary: "",
   });
 
-  const API_URL = "http://localhost:4000/employees";
+  const API_URL = "https://ems-backend-1-46ez.onrender.com/employees";
 
   // FETCH EMPLOYEES
 
