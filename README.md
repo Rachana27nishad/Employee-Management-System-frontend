@@ -1,5 +1,4 @@
-#deploy link
-https://emsfronten.netlify.app/
+
 
 
 
